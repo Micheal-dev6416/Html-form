@@ -1,0 +1,31 @@
+/* Style the whole table */
+table {
+    width: 60%;
+    border-collapse: collapse;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+}
+
+/* Style table headers */
+th {
+    background-color: blue;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Style table cells */
+td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+/* Add color to even rows */
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Change row color when mouse hovers */
+tr:hover {
+    background-color: lightgray;
+}
